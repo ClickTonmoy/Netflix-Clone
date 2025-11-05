@@ -1,0 +1,126 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: black;
+}
+
+header .header {
+  background-image: url(Assets/background.jpg);
+  height: 70vh;
+  opacity: 0.6;
+  background-position: center center;
+  background-repeat: no-repeat;
+  text-align: center;
+}
+
+nav {
+  max-width: 60vw;
+  height: 10vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: auto;
+}
+
+nav img {
+  height: 100%;
+  position: relative;
+  z-index: 10;
+}
+
+nav .red-button {
+    padding: 0px 30px;
+  height: 5vh;
+  text-align: center;
+  border-radius: 5px;
+  font-size: large;
+  background-color: red;
+  color: white;
+}
+
+.header .text {
+  height: 22vh;
+  color: white;
+  font-size: 25px;
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 5vh 0;
+}
+
+.text :nth-child(1) {
+  font-weight: bolder;
+}
+
+.get-started {
+  padding: 5vh 0px;
+  display: flex;
+  justify-content: center;
+}
+
+.get-started input{
+    height: 5vh;
+    width: 20vw;
+}
+
+.get-started .red-button{
+    padding: 0px 30px;
+    height: 5vh;
+    text-align: center;
+    border-radius: 5px;
+    font-size: large;
+    background-color: red;
+    color: white
+}
+
+.line{
+    background-color: rgb(34, 34, 34);
+    height: 6px;
+}
+
+.promo{
+    color: white;
+    padding: 10vh 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.promo .header{
+    font-size: 25px;
+    padding: 5vh 4vw;
+}
+
+.promo .txt{
+    text-align: center;
+}
+
+.promo2 .box{
+    background-color: black;
+    border: 2px solid gray;
+    border-radius: 20px;
+    padding: 0vh 3vw;
+    display: flex;
+    justify-content: space-around;
+   text-align: center;
+   height: 15vh;
+}
+
+.promo2 .box :nth-child(1){
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.promo2 .box .txt{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.promo3{
+justify-content: flex-start;
+padding: 20vh 10vw;
+}
